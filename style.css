@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f4f4f4;
+}
+
+h1 {
+  text-align: center;
+}
+
+.cart {
+  max-width: 600px;
+  margin: auto;
+}
+
+.cart-item {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.item-name {
+  font-weight: bold;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.like-btn {
+  font-size: 20px;
+  background: none;
+  border: none;
+}
+
+.liked {
+  color: red;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.total-price {
+  font-size: 22px;
+  font-weight: bold;
+}
